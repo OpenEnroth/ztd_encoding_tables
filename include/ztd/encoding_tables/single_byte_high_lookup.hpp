@@ -72,7 +72,7 @@ namespace ztd { namespace et {
 			return ::std::nullopt;
 		}
 		if constexpr (_FailureCodePoint != 0) {
-			if (__index_and_codepoint[0] == static_cast<_IndexType>(_FailureCodePoint)) {
+			if (__index_and_codepoint[1] == _FailureCodePoint) {
 				return ::std::nullopt;
 			}
 		}
@@ -93,7 +93,7 @@ namespace ztd { namespace et {
 		}
 		const _TableElementType& __index_and_codepoint = *__it_and_last.current;
 		if constexpr (_FailureCodePoint != 0) {
-			if (__index_and_codepoint[0] == _FailureCodePoint) {
+			if (__index_and_codepoint[1] == _FailureCodePoint) {
 				return ::std::nullopt;
 			}
 		}
