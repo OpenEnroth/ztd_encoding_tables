@@ -47,7 +47,7 @@ ZTD_ENCODING_TABLES_EXTERN_I_ ZTD_INLINE_CONSTEXPR_IF_CXX_I_ const ztd_et_index1
 #if ZTD_IS_ON(ZTD_ENCODING_TABLES_DEFINITION_IS_CONSTEXPR)
      = {
 	       { 0, 0x20AC },
-	       { 1, 0x0081 },
+	       { 1, 0x0081 }, // WHATWG, undefined in Unicode.org's CP1252.TXT.
 	       { 2, 0x201A },
 	       { 3, 0x0192 },
 	       { 4, 0x201E },
@@ -59,10 +59,10 @@ ZTD_ENCODING_TABLES_EXTERN_I_ ZTD_INLINE_CONSTEXPR_IF_CXX_I_ const ztd_et_index1
 	       { 10, 0x0160 },
 	       { 11, 0x2039 },
 	       { 12, 0x0152 },
-	       { 13, 0x008D },
+	       { 13, 0x008D }, // WHATWG, undefined in Unicode.org's CP1252.TXT.
 	       { 14, 0x017D },
-	       { 15, 0x008F },
-	       { 16, 0x0090 },
+	       { 15, 0x008F }, // WHATWG, undefined in Unicode.org's CP1252.TXT.
+	       { 16, 0x0090 }, // WHATWG, undefined in Unicode.org's CP1252.TXT.
 	       { 17, 0x2018 },
 	       { 18, 0x2019 },
 	       { 19, 0x201C },
@@ -75,7 +75,7 @@ ZTD_ENCODING_TABLES_EXTERN_I_ ZTD_INLINE_CONSTEXPR_IF_CXX_I_ const ztd_et_index1
 	       { 26, 0x0161 },
 	       { 27, 0x203A },
 	       { 28, 0x0153 },
-	       { 29, 0x009D },
+	       { 29, 0x009D }, // WHATWG, undefined in Unicode.org's CP1252.TXT.
 	       { 30, 0x017E },
 	       { 31, 0x0178 },
 	       { 32, 0x00A0 },
